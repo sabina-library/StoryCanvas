@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.StoryCanvas"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/burgundy</item>
+        <item name="colorPrimaryVariant">@color/burgundy_dark</item>
+        <item name="colorOnPrimary">@color/cream</item>
+
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">@color/brown_dark</item>
+
+        <item name="colorSurface">@color/card_light</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="android:windowBackground">@color/cream</item>
+
+        <item name="android:statusBarColor">@color/burgundy_dark</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+</resources>

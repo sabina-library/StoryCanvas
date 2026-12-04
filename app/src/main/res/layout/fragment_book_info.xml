@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Кітап туралы"
+            android:fontFamily="serif"
+            android:textSize="25sp"
+            android:textColor="?attr/colorOnSurface"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            app:cardBackgroundColor="@color/burgundy"
+            app:cardCornerRadius="22dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/gold">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_storycanvas"
+                    android:contentDescription="StoryCanvas"/>
+
+                <TextView
+                    android:id="@+id/tvMasterTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:fontFamily="serif"
+                    android:text="Кітапты таңдаңыз"
+                    android:textColor="@color/cream"
+                    android:textSize="30sp"/>
+
+                <TextView
+                    android:id="@+id/tvMasterAuthor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/gold_light"
+                    android:textSize="18sp"/>
+
+                <TextView
+                    android:id="@+id/tvMasterProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:textColor="@color/cream"
+                    android:textSize="16sp"/>
+
+                <ProgressBar
+                    android:id="@+id/masterProgressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="7dp"
+                    android:layout_marginTop="12dp"
+                    android:max="100"
+                    android:progressTint="@color/gold_light"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Спойлерсіз жеке әлем"
+                    android:textColor="@color/gold_light"
+                    android:textSize="13sp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMasterOpenWorld"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="22dp"
+            android:text="Кітап әлемін ашу →"
+            android:textAllCaps="false"
+            android:textColor="@color/cream"
+            android:enabled="false"
+            app:backgroundTint="@color/burgundy"
+            app:cornerRadius="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:text="STORYCANVAS · YOUR WORLD"
+            android:textColor="@color/gold"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

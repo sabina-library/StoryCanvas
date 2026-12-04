@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="burgundy">#702F40</color>
+    <color name="burgundy_dark">#4E1F2B</color>
+    <color name="cream">#F5EDDF</color>
+    <color name="gold">#AD895B</color>
+    <color name="gold_light">#D7B780</color>
+    <color name="brown_dark">#302724</color>
+    <color name="black_soft">#181416</color>
+    <color name="card_light">#FFF9F0</color>
+    <color name="card_dark">#292023</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_dark">#302724</color>
+    <color name="text_light">#F5EDDF</color>
+</resources>

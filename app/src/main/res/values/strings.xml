@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StoryCanvas</string>
+    <string name="app_slogan">Әр кітап — сенің жеке әлемің</string>
+    <string name="home">Басты бет</string>
+    <string name="library">Кітапхана</string>
+    <string name="characters">Кейіпкерлер</string>
+    <string name="relationships">Байланыстар</string>
+    <string name="places">Әлем картасы</string>
+    <string name="events">Оқиғалар</string>
+    <string name="gallery">Галерея</string>
+    <string name="settings">Баптаулар</string>
+    <string name="anti_spoiler">Спойлерден қорғау</string>
+    <string name="add_book">Кітап қосу</string>
+    <string name="reading_progress">Оқу прогресі</string>
+</resources>

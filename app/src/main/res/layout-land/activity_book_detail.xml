@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/detailScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true"
+    android:scrollbars="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/centerGuide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.40"/>
+
+        <LinearLayout
+            android:id="@+id/leftPanel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:orientation="vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/centerGuide"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDetailBack"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="← Артқа"
+                android:textAllCaps="false"
+                android:textColor="?attr/colorOnSurface"
+                app:strokeColor="@color/gold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Менің әлемім"
+                android:fontFamily="serif"
+                android:textSize="26sp"
+                android:textColor="?attr/colorOnSurface"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/burgundy"
+                app:strokeColor="@color/gold"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <ImageView
+                        android:layout_width="65dp"
+                        android:layout_height="65dp"
+                        android:layout_gravity="end"
+                        android:src="@drawable/ic_storycanvas"
+                        android:contentDescription="@string/app_name"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="YOUR STORY UNIVERSE"
+                        android:textSize="9sp"
+                        android:letterSpacing="0.12"
+                        android:textColor="@color/gold_light"/>
+
+                    <TextView
+                        android:id="@+id/tvDetailTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:fontFamily="serif"
+                        android:textSize="25sp"
+                        android:textColor="@color/cream"/>
+
+                    <TextView
+                        android:id="@+id/tvDetailAuthor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/gold_light"/>
+
+                    <TextView
+                        android:id="@+id/tvDetailProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/cream"/>
+
+                    <ProgressBar
+                        android:id="@+id/detailProgressBar"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="7dp"
+                        android:layout_marginTop="8dp"
+                        android:max="100"
+                        android:progressTint="@color/gold_light"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="🔒 Спойлерден қорғау қосулы"
+                        android:textColor="@color/gold_light"
+                        android:textSize="11sp"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rightPanel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:orientation="vertical"
+            app:layout_constraintStart_toEndOf="@id/centerGuide"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Әлемді зерттеу"
+                android:fontFamily="serif"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="26sp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGoToShare"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:text="Байланысу және бөлісу ↓"
+                android:textAllCaps="false"
+                android:textColor="@color/cream"
+                app:backgroundTint="@color/burgundy"
+                app:cornerRadius="14dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCharacters"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:text="Кейіпкерлер"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_characters"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRelationships"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:text="Байланыстар"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_relationships"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEvents"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:text="Оқиғалар"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_events"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPlaces"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:text="Орындар"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_places"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGallery"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:text="Галерея"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_gallery"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnReadingProgress"
+                    android:layout_width="0dp"
+                    android:layout_height="90dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:text="Оқу прогресі"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/colorOnSurface"
+                    app:backgroundTint="?attr/colorSurface"
+                    app:strokeColor="@color/gold"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_progress"
+                    app:iconGravity="textTop"
+                    app:iconSize="26dp"
+                    app:iconPadding="5dp"
+                    app:iconTint="@color/gold"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Байланысу және бөлісу"
+                android:fontFamily="serif"
+                android:textSize="23sp"
+                android:textColor="?attr/colorOnSurface"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWebSearch"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="10dp"
+                android:text="Интернеттен кітапты іздеу"
+                android:textAllCaps="false"
+                android:textColor="@color/cream"
+                app:backgroundTint="@color/burgundy"
+                app:cornerRadius="14dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShareBook"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="8dp"
+                android:text="Оқу прогресімен бөлісу"
+                android:textAllCaps="false"
+                android:textColor="@color/cream"
+                app:backgroundTint="@color/burgundy"
+                app:cornerRadius="14dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEmail"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="8dp"
+                android:text="Электрондық поштаға жіберу"
+                android:textAllCaps="false"
+                android:textColor="?attr/colorOnSurface"
+                app:strokeColor="@color/gold"
+                app:cornerRadius="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Бөлісу кезінде кейіпкерлер мен жасырылған оқиғалар жіберілмейді."
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="11sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:text="STORYCANVAS · YOUR WORLD"
+                android:textColor="@color/gold"
+                android:letterSpacing="0.12"
+                android:textSize="10sp"/>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

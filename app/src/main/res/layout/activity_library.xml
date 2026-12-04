@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/libraryRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="?android:attr/colorBackground">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLibraryBack"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:text="← Артқа"
+        android:textAllCaps="false"
+        android:textColor="?attr/colorOnSurface"
+        app:strokeColor="@color/gold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Менің кітапханам"
+        android:fontFamily="serif"
+        android:textSize="30sp"
+        android:textColor="?attr/colorOnSurface"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="YOUR PERSONAL COLLECTION"
+        android:textSize="12sp"
+        android:letterSpacing="0.12"
+        android:textColor="@color/gold"/>
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/masterContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="18dp"/>
+
+</LinearLayout>

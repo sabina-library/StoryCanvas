@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".StoryCanvasApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_storycanvas"
+        android:roundIcon="@drawable/ic_storycanvas"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StoryCanvas">
+
+        <activity
+            android:name=".WorldFragmentsActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".LibraryActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".WorldActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <activity
+            android:name=".BookDetailActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MAIN"/>
+
+                <category android:name="android.intent.category.LAUNCHER"/>
+
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
